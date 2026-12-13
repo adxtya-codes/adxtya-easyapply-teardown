@@ -37,7 +37,7 @@ const MOMENTS = [
         <h3 class="card-title">Associate Product Manager</h3>
         <p class="meta">Northwind Labs &middot; Remote</p>
         <div class="chips">
-          <span class="chip good">0-2 yrs</span>
+          <span class="chip warn">3+ yrs asked &middot; you 0</span>
           <span class="chip">2 questions &middot; ~3 min</span>
           <span class="chip warn">written answer</span>
         </div>
@@ -90,26 +90,26 @@ const MOMENTS = [
     beforeStep: 'Step 2 of 6 · job detail',
     afterStep: 'Moment 2 · job detail, with a preflight',
     caption:
-      'The requirement is in the description, several lines down, and the "already applied" state is a small line near the button. The proposed version reads the posting and the applicant record before the click and says what the application will ask.',
+      'Same posting in both panes. On the left the requirement is in the description, several lines down, and nothing says the application ends with a written answer. The proposed version reads the posting and the applicant record before the click, and says what the application will ask.',
     before: `
       <div class="appbar"><span class="logo">in</span><span class="searchbar">product manager &middot; remote</span></div>
       <div class="screen">
-        <h2 class="screen-title">Product Manager</h2>
-        <p class="meta">Halvard Systems &middot; Remote &middot; Full-time</p>
+        <h2 class="screen-title">Associate Product Manager</h2>
+        <p class="meta">Northwind Labs &middot; Remote &middot; Full-time</p>
         <p class="meta muted tiny" style="margin-top:6px;">Posted 3 days ago &middot; 47 applicants</p>
         <div style="margin:14px 0 16px;"><button class="btn wide" type="button">Easy Apply</button></div>
         <div class="section-label">About the role</div>
         <p class="meta" style="line-height:1.6;">You will own the roadmap for our workflow products, work with design and engineering on discovery, and turn customer interviews into a prioritised backlog. You will report to the Head of Product.</p>
         <div class="section-label">What we are looking for</div>
         <p class="meta" style="line-height:1.6;">3+ years of experience in product management, ideally in B2B software. Strong written communication. Comfortable running discovery with enterprise customers. Experience with analytics tooling is a plus.</p>
-        <p class="meta muted tiny" style="margin-top:14px;">You applied to this job on 9 Dec 2026.</p>
+        <p class="meta muted tiny" style="margin-top:14px;">Nothing on this page says the application ends with a written answer.</p>
       </div>
     `,
     after: `
       <div class="appbar"><span class="logo">in</span><span class="searchbar">product manager &middot; remote</span></div>
       <div class="screen">
-        <h2 class="screen-title">Product Manager</h2>
-        <p class="meta">Halvard Systems &middot; Remote &middot; Full-time</p>
+        <h2 class="screen-title">Associate Product Manager</h2>
+        <p class="meta">Northwind Labs &middot; Remote &middot; Full-time</p>
         <div class="notice warn" style="margin-top:14px;">
           <strong>This one probably is not for you.</strong>
           The posting asks for 3+ years of product management experience. Your profile has 0 years of full-time experience and a freelance record. You can still apply.
@@ -118,7 +118,7 @@ const MOMENTS = [
         <div class="row"><span class="k">Profile fields</span><span class="v">6, already filled</span></div>
         <div class="row"><span class="k">Screening questions</span><span class="v">2</span></div>
         <div class="row"><span class="k">Written answer</span><span class="v">1 <em>about 150 words</em></span></div>
-        <div class="row"><span class="k">Already applied</span><span class="v">9 Dec 2026</span></div>
+        <div class="row"><span class="k">Previously applied</span><span class="v">No</span></div>
         <div class="row"><span class="k">Estimated time</span><span class="v">~3 min</span></div>
         <div class="btnrow" style="padding:16px 0 0;">
           <button class="btn after" type="button">Apply with saved answers</button>
@@ -140,6 +140,7 @@ const MOMENTS = [
       <div class="steprail"><span>1 of 6</span><div class="bar"><span style="width:16%"></span></div></div>
       <div class="screen">
         <h2 class="screen-title">Contact info</h2>
+        <p class="meta muted tiny">Northwind Labs &middot; Associate Product Manager</p>
         <p class="meta muted tiny" style="margin-bottom:14px;">Fields marked with an asterisk are required.</p>
         <div class="field"><label>Email address *</label><div class="input filled">singh.aditya8213@gmail.com</div></div>
         <div class="field"><label>Phone country code *</label><div class="input filled">India (+91)</div></div>
@@ -182,6 +183,7 @@ const MOMENTS = [
       <div class="steprail"><span>4 of 6</span><div class="bar"><span style="width:66%"></span></div></div>
       <div class="screen">
         <h2 class="screen-title">Additional questions</h2>
+        <p class="meta muted tiny">Northwind Labs &middot; Associate Product Manager</p>
         <p class="meta muted tiny" style="margin-bottom:16px;">Your answers will be shared with the employer.</p>
         <p class="q">How many years of experience do you have with product roadmaps?</p>
         <div class="field"><label>Your answer *</label><div class="input">Select an option</div></div>
@@ -224,6 +226,7 @@ const MOMENTS = [
       <div class="steprail"><span>5 of 6</span><div class="bar"><span style="width:83%"></span></div></div>
       <div class="screen">
         <h2 class="screen-title">Additional questions</h2>
+        <p class="meta muted tiny">Northwind Labs &middot; Associate Product Manager</p>
         <p class="q" style="margin-top:14px;">Tell us about something you built.</p>
         <p class="meta muted tiny" style="margin-bottom:8px;">Your answer will be shared with the employer.</p>
         <textarea class="mock" placeholder="Type your answer"></textarea>
@@ -281,7 +284,8 @@ const MOMENTS = [
       <div class="appbar"><span class="logo">in</span><span class="searchbar">Easy Apply</span></div>
       <div class="done">
         <div class="tick">&#10003;</div>
-        <h2 class="screen-title">Your application was sent to Halvard Systems.</h2>
+        <h2 class="screen-title">Your application was sent to Northwind Labs.</h2>
+        <p class="meta muted tiny" style="margin-top:6px;">Associate Product Manager &middot; 13 Dec 2026, 2:12 pm</p>
         <p class="meta muted" style="margin-top:8px;">The employer will contact you if they would like to move forward.</p>
       </div>
       <div class="btnrow"><button class="btn outline wide" type="button">Done</button></div>
