@@ -102,7 +102,6 @@ const MOMENTS = [
         <p class="meta" style="line-height:1.6;">You will own the roadmap for our workflow products, work with design and engineering on discovery, and turn customer interviews into a prioritised backlog. You will report to the Head of Product.</p>
         <div class="section-label">What we are looking for</div>
         <p class="meta" style="line-height:1.6;">3+ years of experience in product management, ideally in B2B software. Strong written communication. Comfortable running discovery with enterprise customers. Experience with analytics tooling is a plus.</p>
-        <p class="meta muted tiny" style="margin-top:14px;">Nothing on this page says the application ends with a written answer.</p>
       </div>
     `,
     after: `
